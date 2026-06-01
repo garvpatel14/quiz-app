@@ -9,22 +9,23 @@
 
 ## 🚀 Deploy to GitHub Pages
 
-1. **Push to GitHub**
+1. **Create a new repository on GitHub**
+   - Go to https://github.com/new
+   - Repository name: `quiz-app`
+   - Make it Public
+   - Don't initialize with README
+   - Click "Create repository"
+
+2. **Push your code** (already done!)
 ```bash
-cd quiz-app
-git init
-git add .
-git commit -m "Add ProQuiz app"
-git remote add origin https://github.com/YOUR_USERNAME/quiz-app.git
-git branch -M main
 git push -u origin main
 ```
 
-2. **Enable GitHub Pages**
+3. **Enable GitHub Pages**
    - Go to repo Settings → Pages
    - Source: Deploy from branch **main** → **/ (root)**
    - Click Save
-   - Visit: `https://YOUR_USERNAME.github.io/quiz-app/`
+   - Visit: `https://garvpatel14.github.io/quiz-app/`
 
 ## ✅ What You Have
 
