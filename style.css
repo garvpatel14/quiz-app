@@ -271,29 +271,6 @@ body {
     color: #94a3b8;
     margin-bottom: 20px;
 }
-.circular-chart {
-    display: block;
-    margin: 0 auto 20px;
-    max-width: 120px;
-    max-height: 120px;
-}
-.circle-bg {
-    fill: none;
-    stroke: rgba(255,255,255,0.1);
-    stroke-width: 3.8;
-}
-.circle {
-    fill: none;
-    stroke-width: 2.8;
-    stroke-linecap: round;
-    transition: stroke-dasharray 1.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.percentage {
-    fill: #fff;
-    font-size: 8px;
-    font-weight: 600;
-    text-anchor: middle;
-}
 
 .leaderboard {
     margin-top: 25px;

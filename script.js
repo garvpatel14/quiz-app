@@ -208,34 +208,7 @@ function showScore() {
     quizScreen.style.display = "none";
     scoreScreen.style.display = "block";
     
-    const percentage = Math.round((score / questions.length) * 100);
-    const circle = document.getElementById("score-circle");
-    const scoreText = document.getElementById("score-text");
     const finalScoreText = document.getElementById("final-score-text");
-    
-    let strokeColor = "#f87171";
-    if(percentage >= 50) strokeColor = "#fbbf24";
-    if(percentage >= 80) strokeColor = "#4ade80";
-    
-    circle.style.stroke = strokeColor;
-    
-    setTimeout(() => {
-        circle.setAttribute("stroke-dasharray", `${percentage}, 100`);
-        let count = 0;
-        const duration = 1500;
-        const interval = duration / (percentage || 1);
-        
-        if (percentage > 0) {
-            const counter = setInterval(() => {
-                count++;
-                scoreText.innerText = `${count}%`;
-                if (count >= percentage) clearInterval(counter);
-            }, interval);
-        } else {
-            scoreText.innerText = `0%`;
-        }
-    }, 100);
-    
     finalScoreText.innerHTML = `You scored <strong>${score}</strong> out of <strong>${questions.length}</strong>`;
     
     // Save to localStorage and update leaderboard
