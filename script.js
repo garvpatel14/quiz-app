@@ -208,6 +208,12 @@ function showScore() {
     quizScreen.style.display = "none";
     scoreScreen.style.display = "block";
     
+    const percentage = questions.length ? Math.round((score / questions.length) * 100) : 0;
+    const circle = document.getElementById("score-circle");
+    const scoreText = document.getElementById("score-text");
+    circle.style.stroke = percentage >= 80 ? "#4ade80" : percentage >= 50 ? "#fbbf24" : "#f87171";
+    circle.setAttribute("stroke-dasharray", `${percentage}, 100`);
+    scoreText.textContent = percentage + "%";
     const finalScoreText = document.getElementById("final-score-text");
     finalScoreText.innerHTML = `You scored <strong>${score}</strong> out of <strong>${questions.length}</strong>`;
     
